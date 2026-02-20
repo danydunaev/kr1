@@ -1,0 +1,2 @@
+ python -m uvicorn main:my_app --reload
+ .venv/bin/python3 -m uvicorn main:my_app --reload
